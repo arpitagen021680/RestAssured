@@ -26,36 +26,7 @@ Version Control: Git / GitHub
 
 CI/CD: Jenkins / GitLab CI
 
-3. Project Structure
-
-RestAssuredFramework/
-│
-├── src/
-│   ├── main/
-│   │   └── java/
-│   │       ├── client/
-│   │       │   └── ApiClient.java
-│   │       │
-│   │       ├── services/
-│   │       │   └── UserService.java
-│   │       │
-│   │       └── utils/
-│   │           └── ApiUtils.java
-│   │
-│   └── test/
-│       ├── java/
-│       │   └── tests/
-│       │       ├── testdata
-│       │       └── UserApiTest.java
-│       │
-│       └── resources/
-│           ├── testdata.properties
-│           └── testng.xml
-│
-├── pom.xml
-└── README.md
-
-4. Framework Architecture
+3. Framework Architecture
 
 The framework follows a layered architecture:
 
@@ -86,7 +57,7 @@ Utility Layer
 Manages configuration, test data, JSON parsing, and reusable helper methods.
 
 
-8. How to Execute Tests
+4. How to Execute Tests
 
 Prerequisites
 
@@ -119,7 +90,7 @@ Execute TestNG Suite
 
 mvn test -DsuiteXmlFile=src/test/resources/testng.xml
 
-9. Reporting and Logging
+5. Reporting and Logging
 
 TestNG reports provide test execution results.
 
@@ -129,7 +100,7 @@ Logging captures request details, response details, execution status, and failur
 
 Failed test cases can be analyzed using request/response logs.
 
-10. CI/CD Integration
+6. CI/CD Integration
 
 The framework can be integrated with Jenkins or GitLab CI pipelines to support automated API regression testing.
 
@@ -147,7 +118,7 @@ Generate test execution reports.
 
 Publish reports and notify stakeholders.
 
-11. Key Framework Features
+7. Key Framework Features
 
 Reusable REST Assured API client.
 
@@ -169,7 +140,7 @@ CI/CD integration readiness.
 
 Scalable architecture for adding new API endpoints.
 
-12. Future Enhancements
+8. Future Enhancements
 
 OAuth 2.0 and JWT authentication support.
 
